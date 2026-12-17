@@ -1,0 +1,27 @@
+{
+  "name": "fake-crypto-casino-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "deploy:commands": "ts-node src/deploy-commands.ts"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^1.7.1",
+    "decimal.js": "^10.4.3",
+    "discord-api-types": "^0.37.61",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "mongoose": "^7.6.3",
+    "node-cron": "^3.0.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.25",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
